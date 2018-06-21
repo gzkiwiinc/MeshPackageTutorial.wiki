@@ -4,7 +4,7 @@ DataLabel 用作显示数据，一共 5 种类型：
 
 ## CoupleLabel
 
-![image]https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/couple_label.png) ![image]https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/couple_label_transparent.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/couple_label.png) ![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/couple_label_transparent.png)
 
 同时显示左右两个数据，例如经纬度：
 
@@ -33,7 +33,7 @@ const label = (
 
 ## DetailLabel
 
-![image]https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/plain_text_label.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/plain_text_label.png)
 
 只显示一个数据，带有一个标题：
 
@@ -60,7 +60,7 @@ const label = (
 
 ## RateLabel
 
-![image]https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/rate_label.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/rate_label.png)
 
 以比例的方式显示数据，带有标题：
 
@@ -93,7 +93,7 @@ const label = (
 
 ## IconLabel
 
-![image]https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/icon_label.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/icon_label.png)
 
 中间包含一原型 icon 图片
 

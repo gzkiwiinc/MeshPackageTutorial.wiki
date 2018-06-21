@@ -22,11 +22,11 @@
 
 效果如下：
 
-![image]https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/size_example1.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/size_example1.png)
 
 但如果将粘底的 buttonGroup 去掉，waypointMap 会由于没有「粘着点」而失去高度，无法显示：
 
-![image]https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/size_example2.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/size_example2.png)
 
 此时需要为 waypointMap 本身指定 alignment 属性，则 waypointMap 可以正确全屏显示：
 
@@ -35,6 +35,6 @@
 </waypointmap>
 ```
 
-![image]https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/size_example3.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/size_example3.png)
 
 
