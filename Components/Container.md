@@ -6,7 +6,7 @@
 
 MainPage 代表 Package 的首页，也就是我们进入 Mission 之后就会看到的 FeatureList 页面:
 
-![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/mainpage.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/blob/master/images/mainpage.png)
 
 上面红色线框部分即为可用于布局的区域。通常在 Package 的编写中会被用于：
 
@@ -32,7 +32,7 @@ const contianer = (
 
 SettingPage 为普通的设置页：
 
-![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/settingpage.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/blob/master/images/settingpage.png)
 
 上面红色线框部分即为可用于布局的区域。通常在 Package 的编写中会被广泛用于全屏设置的场景：
 
@@ -61,7 +61,7 @@ const contianer = (
 
 VideoPage 为带图传的设置页：
 
-![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/videopage.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/blob/master/images/videopage.png)
 
 红色线框部分即为可用于布局的区域。通常被用于需要实时操控飞机的设置页：
 
@@ -88,7 +88,7 @@ const contianer = (
 
 ## HandlerPage
 
-![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/handlerpage.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/blob/master/images/handlerpage.png)
 
 ```xml
 <handlerpage previewerMode="gimbal">

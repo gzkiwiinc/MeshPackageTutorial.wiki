@@ -2,7 +2,7 @@
 
 edit | simpleOverview | detailOverview
 --- | --- | ---
-![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/waypoint_map.png) | ![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/waypoint_map_simple.png)| ![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/waypoint_map_detail.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/blob/master/images/waypoint_map.png) | ![image](https://github.com/gzkiwiinc/MeshPackageTutorial/blob/master/images/waypoint_map_simple.png)| ![image](https://github.com/gzkiwiinc/MeshPackageTutorial/blob/master/images/waypoint_map_detail.png)
 
 绘制或展示飞行路径并且实时地图，显示飞机以及成员的位置的地图控件。下面的例子中在地图内部嵌入了一个 coupleLabel 作为使用示例，但它并不是必须要与 map 控件一起使用:
 

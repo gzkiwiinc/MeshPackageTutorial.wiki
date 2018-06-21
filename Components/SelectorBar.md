@@ -4,7 +4,7 @@ SelectorBar 为滑竿选择控件，一共有 3 种类型。
 
 ## SlideBar
 
-![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/slide_bar.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/blob/master/images/slide_bar.png)
 
 SlideBar 为顺滑型滑竿控件，数值为整型，在起始和终点值之间连续变化：
 
@@ -44,7 +44,7 @@ const bar = (
 
 ## DegreeBar
 
-![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/degree_bar.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/blob/master/images/degree_bar.png)
 
 DegreeBar 为分级滑动滑竿控件，数值为整型，在起始点跟终点值之间定距离变化：
 

@@ -1,6 +1,6 @@
 # ButtonGroup
 
-![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/button_group.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/blob/master/images/button_group.png)
 
 ButtonGroup 为按钮组，通常位于界面底部，包含一个或者两个按钮：
 

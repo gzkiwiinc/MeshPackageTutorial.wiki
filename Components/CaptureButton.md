@@ -1,6 +1,6 @@
 # CaptureButton
 
-![image](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/capture_button.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/blob/master/images/capture_button.png)
 
 用于控制飞机拍照(Capture)或者录像(Record)的按钮：
 
