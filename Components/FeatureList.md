@@ -1,6 +1,6 @@
 # FeatureList
 
-![image](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/components/images/feature_list.png)
+![image]https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/feature_list.png)
 
 FeatureList 为 Mission 开始后，在界面的图传下方显示的 Feature 列表。包含 FeatureList 控件的页面会以 `FeatureListViewController` 来展示：
 

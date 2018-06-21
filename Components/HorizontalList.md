@@ -1,6 +1,6 @@
 # HorizontalList
 
-![image](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/components/images/hroizontal_list.png)
+![image]https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/hroizontal_list.png)
 
 横向选择菜单
 

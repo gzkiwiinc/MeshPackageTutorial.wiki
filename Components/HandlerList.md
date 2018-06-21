@@ -1,6 +1,6 @@
 # HandlerList
 
-![image](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/components/images/mission_handler_list.png)
+![image]https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/images/mission_handler_list.png)
 
 包含 handlerlist 的页面为 handler 页面，默认包含图传控件。 而 handlerlist 为 Handler 页面中的操作选项列表。列表的 cell 包含两种样式，“Switch(开关)” 与 “Detail(详细)”。当 item 中包含 switch 标签，则为 switch cell，只包含 string 或者变量绑定，则为 detail cell：
 
