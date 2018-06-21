@@ -1,6 +1,6 @@
 1. [简介](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/introduction)
 2. [开发一个简单的 package](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/meshhelloworld)
-3. [Package Components](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/components/home)
+3. [Package Components](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/components/index)
 4. [Package JS API](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/jsapi/jsapi)
     - 4.1 [Feature 以及其生命周期控制](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/jsapi/feature)
     - 4.2 [Mission 信息获取及设置](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/jsapi/mission)
