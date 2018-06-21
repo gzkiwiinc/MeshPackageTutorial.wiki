@@ -12,7 +12,7 @@
 
 简而言之，页面的组件将 package 中的每个页面拆分成不同的组件，并允许绑定相关属性和事件，使用 jsx 语法进行编写。最后将编写好的组件传给 envoy 进行渲染。
 
-定制的页面组件的具体信息、属性、事件请参照 [页面组件文档](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/components/index)
+定制的页面组件的具体信息、属性、事件请参照 [页面组件文档](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/componentsindex)
 
 ### envoy
 

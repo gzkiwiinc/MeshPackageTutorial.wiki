@@ -1,6 +1,6 @@
 # VerticalList
 
-![image](images/vertical_list.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/components/images/vertical_list.png)
 
 竖向选择菜单
 

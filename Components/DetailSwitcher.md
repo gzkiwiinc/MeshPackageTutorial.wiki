@@ -1,6 +1,6 @@
 # DetailSwitcher
 
-![image](images/detail_switcher.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/components/images/detail_switcher.png)
 
 带标题的开关控件
 

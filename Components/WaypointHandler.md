@@ -1,6 +1,6 @@
 # WaypointHandler
 
-![image](images/waypoint_handler.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/components/images/waypoint_handler.png)
 
 用于调整 waypoint 的属性列表：
 
