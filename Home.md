@@ -1,6 +1,5 @@
 1. [简介](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/introduction)
 2. [开发一个简单的 package](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/meshhelloworld)
-2. [Feature Manger](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/featuremanager)
 3. Package Components
     - 3.1 [Common](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/components/common)
     - 3.2 [Container](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/components/container)
