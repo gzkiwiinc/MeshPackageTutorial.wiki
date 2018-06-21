@@ -12,7 +12,7 @@
 
 简而言之，页面的组件将 package 中的每个页面拆分成不同的组件，并允许绑定相关属性和事件，使用 jsx 语法进行编写。最后将编写好的组件传给 envoy 进行渲染。
 
-定制的页面组件的具体信息、属性、事件请参照 [页面组件文档](/components)
+定制的页面组件的具体信息、属性、事件请参照 [页面组件文档](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/components)
 
 ### envoy
 
@@ -154,7 +154,7 @@ instance.props.myStore.setReturnHomeDeviceFeatureDataMap({});
 
 该章节中的所有代码都可在 [HelloWorld](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/HelloWorldPackage) 中找到
 
-在阅读完 [简介](/introduction) 文档后现在你的项目中已经有了下列文件
+在阅读完 [简介](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/introduction) 文档后现在你的项目中已经有了下列文件
 
 ```
 	├── envoy.config.js 						// envoy config 文件
@@ -262,4 +262,8 @@ yarn dev
 
 在 Mesh App 中读取了本地的 package 后能看到的最终效果为
 
-![image](/graphs/helloworldscreenshot.png)
+![image](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/graphs/helloworldscreenshot.png)
+
+# What's Next
+
+接下来可以阅读 [MeshFirstTakeOff 文档](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/meshfirsttakeoff) 来学习更复杂的 package 开发，该教程将指导你实现让飞机起飞、返航等操作。

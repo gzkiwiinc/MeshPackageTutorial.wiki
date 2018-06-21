@@ -16,7 +16,7 @@ Mesh Package 的基本架构、与原生层、飞机和服务器的关系如下
 
 从上图可以看到，开发者触碰到的只是最顶端的 `Package` 的开发，开发中涉及到对飞机的操控、飞机状态的获取以及与服务器的连接，都由原生层处理好并暴露出 JS API 供 package 调用。
 
-其中原生层暴露的 JS API 可以在 [JS API 文档](/jsapi/jsapi) 中查看
+其中原生层暴露的 JS API 可以在 [JS API 文档](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/jsapi/jsapi) 中查看
 
 ## Getting Started
 
@@ -237,4 +237,4 @@ module.exports = {
 
 做完以上步骤后，基本的环境配置已经完成了。现在一切就绪，接下来可以创建 `src` 文件夹准备开发一个简单的 package
 
-请阅读下一文档 [开发一个简单的 package](/meshhelloworld)
+请阅读下一文档 [开发一个简单的 package](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/meshhelloworld)
