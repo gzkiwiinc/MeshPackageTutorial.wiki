@@ -152,6 +152,8 @@ instance.props.myStore.setReturnHomeDeviceFeatureDataMap({});
 
 ## 开发一个简单的 HelloWorld package
 
+该章节中的所有代码都可在 [HelloWorld](https://github.com/gzkiwiinc/MeshPackageTutorial/tree/master/HelloWorldPackage) 中找到
+
 在阅读完 [简介](/introduction) 文档后现在你的项目中已经有了下列文件
 
 ```
