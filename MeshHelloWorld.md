@@ -54,7 +54,7 @@ envoy.render(
 
 ### featureManager
 
-featureManager 是 mesh-envoy 暴露出来的一个基类，主要是用于封装使用 `featureControl` 在协作中获取飞机信息、执行任务、操控飞机的操作。基类中已经基本封装好了必要的接口，详情可以查看 [featureManager]() 的文档。下图勾勒了 featureManager 在 package 中进行一次协作的基本流程。
+featureManager 是 mesh-envoy 暴露出来的一个基类，主要是用于封装使用 `featureControl` 在协作中获取飞机信息、执行任务、操控飞机的操作。基类中已经基本封装好了必要的接口，详情可以查看 [featureManager](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/featuremanager) 的文档。下图勾勒了 featureManager 在 package 中进行一次协作的基本流程。
 
 ![image](graphs/FeatureManagerFlow.png)
 
@@ -99,7 +99,7 @@ export default new MyFeatureManager()
 
 上面的示例中，我们自定义了两个事件 `homepoint` 和 `location` ，并对它们进行了监听。一旦相关事件触发了，就会调用定义好的回调来获取相关信息。
 
-更多 featureManager 基类相关的信息请关注 [featureManager]() 文档。
+更多 featureManager 基类相关的信息请关注 [featureManager](https://github.com/gzkiwiinc/MeshPackageTutorial/wiki/featuremanager) 文档。
 
 ### store
 
